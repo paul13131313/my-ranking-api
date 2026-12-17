@@ -78,7 +78,8 @@ async function handleDigest(env) {
 			'anthropic-version': '2023-06-01',
 		},
 		body: JSON.stringify({
-			model: 'claude-sonnet-4-5-20250929',
+			model: 'claude-sonnet-5-5',
+			thinking: { type: 'between_tools' },
 			max_tokens: 256,
 			messages: [{
 				role: 'user',
@@ -235,7 +236,8 @@ export default {
 							'anthropic-version': '2023-06-01',
 						},
 						body: JSON.stringify({
-							model: 'claude-sonnet-4-5-20250929',
+							model: 'claude-sonnet-5-5',
+							thinking: { type: 'between_tools' },
 							max_tokens: 1,
 							messages: [{ role: 'user', content: 'ping' }],
 						}),
@@ -315,7 +317,8 @@ export default {
 						'anthropic-version': '2023-06-01',
 					},
 					body: JSON.stringify({
-						model: 'claude-sonnet-4-5-20250929',
+						model: 'claude-sonnet-5-5',
+						thinking: { type: 'between_tools' },
 						max_tokens: 1024,
 						messages: [{
 							role: 'user',
